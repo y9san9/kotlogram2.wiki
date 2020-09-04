@@ -1,9 +1,14 @@
 Handling updates is very easy with this library:
 ```kotlin
 client.updates {
-    // First lambda is optional
-    message({ it.out assert true }){ message ->
-        // message - wrapped TLMessage
+    command("start") {
+        it.reply("Welcome!")
+    }
+    message { message ->
+        filter {
+            message.out == true
+        }
+        message.reply("my message")
     }
     all {
         // All unwrapped updates, should be removed later
