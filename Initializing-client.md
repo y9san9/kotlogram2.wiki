@@ -11,4 +11,4 @@ val client = KotlogramClient(
     ), sessionName
 )
 ```
-Where `sessionName` is optional parameter and you need to specify it only if you are using some sesssions
+Where `sessionName` is optional parameter and you has to specify it only if you are using some sesssions
