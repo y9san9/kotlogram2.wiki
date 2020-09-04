@@ -37,7 +37,7 @@ codeHandler.check("code")
 ```
 
 ### Default implementation
-There is already default implementation to work from command line
+There is already default implementation to work from command line (if you call `client.auth(...)` without lambda parameter)
 ```kotlin
 client.auth(phone) {
     code {
